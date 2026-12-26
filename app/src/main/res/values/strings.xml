@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GhostLock54</string>
+    <string name="btn_perm">1. 请求 Shizuku 权限</string>
+    <string name="btn_chmod">2. chmod +x 二进制</string>
+    <string name="btn_run">3. 执行 ghostlock54</string>
+</resources>
